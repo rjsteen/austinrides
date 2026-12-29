@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:43:40.061864+00:00",
+  "updated": "2026-12-29T02:50:19.562504+00:00",
   "source": "https://www.austinridgeriders.com/events",
   "events": [
     {
@@ -10,88 +10,11 @@
       "url": "https://www.austinridgeriders.com/events/cranksgiving"
     },
     {
-      "title": "Sunday Group Ride",
-      "start": "2026-11-08",
-      "time": "",
-      "location": "Walnut Creek",
-      "url": "https://www.tickettailor.com/events/austinridgeriders/1999648"
-    },
-    {
-      "title": "Sunday Group Ride",
-      "start": "2026-11-15",
-      "time": "",
-      "location": "GTX Trails",
-      "url": "https://www.tickettailor.com/events/austinridgeriders/2000645"
-    },
-    {
-      "title": "Advanced Group Ride",
-      "start": "2026-11-21",
-      "time": "",
-      "location": "Goodwater Loop",
-      "url": "https://www.tickettailor.com/events/austinridgeriders/2000622"
-    },
-    {
-      "title": "Sunday Group Ride",
-      "start": "2026-11-22",
-      "time": "",
-      "location": "GTX Trails",
-      "url": "https://www.tickettailor.com/events/austinridgeriders/2000645"
-    },
-    {
-      "title": "Monthly Group Ride",
-      "start": "2026-11-28",
-      "time": "",
-      "location": "Cranksgiving",
-      "url": "https://www.bikereg.com/arrcranksgiving"
-    },
-    {
       "title": "Cranksgiving",
       "start": "2026-11-28",
       "time": "",
       "location": "",
       "url": ""
-    },
-    {
-      "title": "Sunday Group Ride",
-      "start": "2026-11-29",
-      "time": "",
-      "location": "GTX Trails",
-      "url": "https://www.tickettailor.com/events/austinridgeriders/2000645"
-    },
-    {
-      "title": "Sunday Group Ride",
-      "start": "2026-12-06",
-      "time": "",
-      "location": "Mary Moore",
-      "url": "https://www.tickettailor.com/events/austinridgeriders/2001601"
-    },
-    {
-      "title": "Sunday Group Ride",
-      "start": "2026-12-13",
-      "time": "",
-      "location": "Circle C Metro",
-      "url": "https://www.tickettailor.com/events/austinridgeriders/1999896"
-    },
-    {
-      "title": "Advanced Group Ride",
-      "start": "2026-12-19",
-      "time": "",
-      "location": "Mount Lakeway",
-      "url": "https://www.tickettailor.com/events/austinridgeriders/2000627"
-    },
-    {
-      "title": "Sunday Group Ride",
-      "start": "2026-12-20",
-      "time": "",
-      "location": "Circle C Metro",
-      "url": "https://www.tickettailor.com/events/austinridgeriders/1999896"
-    },
-    {
-      "title": "Sunday Group Ride",
-      "start": "2026-12-27",
-      "time": "",
-      "location": "Circle C Metro",
-      "url": "https://www.tickettailor.com/events/austinridgeriders/1999896"
     }
   ]
 }
